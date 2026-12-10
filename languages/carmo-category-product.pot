@@ -1,0 +1,217 @@
+# Copyright (C) 2026 João Carmo Pereira
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Carmo Category Product 0.1.31\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/carmo-category-product\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-10T18:29:20+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: carmo-category-product\n"
+
+#. Plugin Name of the plugin
+#: carmo-category-product.php
+msgid "Carmo Category Product"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: carmo-category-product.php
+msgid "https://github.com/carmopereira/carmo-category-product"
+msgstr ""
+
+#. Description of the plugin
+#: carmo-category-product.php
+msgid "Adds a WooCommerce product carousel block filtered by category, with configurable columns for desktop and mobile."
+msgstr ""
+
+#. Author of the plugin
+#: carmo-category-product.php
+msgid "João Carmo Pereira"
+msgstr ""
+
+#. Author URI of the plugin
+#: carmo-category-product.php
+msgid "https://profiles.wordpress.org/carmopereira/"
+msgstr ""
+
+#: src/carmo-category-product/render.php:23
+msgid "O WooCommerce tem de estar ativo para mostrar este carousel de produtos."
+msgstr ""
+
+#: src/carmo-category-product/render.php:30
+msgid "Esta versão do WooCommerce não tem o bloco Product Collection disponível, necessário para este carousel."
+msgstr ""
+
+#: src/carmo-category-product/render.php:60
+msgid "Escolha produtos nas definições do bloco para os mostrar neste carousel."
+msgstr ""
+
+#: src/carmo-category-product/render.php:270
+msgid "Produtos anteriores"
+msgstr ""
+
+#: src/carmo-category-product/render.php:276
+msgid "Produtos seguintes"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:43
+msgid "(sem nome)"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:154
+msgid "Todas as categorias"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:167
+msgid "Definições do carousel"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:173
+msgid "Origem dos produtos"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:180
+#: src/carmo-category-product/edit.js:269
+msgid "Categoria de produto"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:187
+msgid "Produtos escolhidos"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:202
+msgid "Produtos"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:232
+msgid "Escreva para procurar produtos. Aparecem no carousel pela ordem em que os escolher."
+msgstr ""
+
+#: src/carmo-category-product/edit.js:238
+msgid "Título (opcional)"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:258
+msgid "Não foram encontradas categorias de produto. Confirme que o WooCommerce está ativo."
+msgstr ""
+
+#: src/carmo-category-product/edit.js:284
+msgid "Subtítulo (opcional)"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:288
+msgid "Texto curto por cima do título, por exemplo «Produtos»."
+msgstr ""
+
+#: src/carmo-category-product/edit.js:302
+msgid "Classe CSS do subtítulo"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:306
+msgid "Opcional. Uma ou mais classes do tema para dar estilo ao subtítulo, separadas por espaços."
+msgstr ""
+
+#: src/carmo-category-product/edit.js:320
+msgid "Elemento do título"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:326
+msgid "Usado quando preenche o título acima."
+msgstr ""
+
+#: src/carmo-category-product/edit.js:330
+msgid "O título mostra automaticamente o nome da categoria escolhida."
+msgstr ""
+
+#: src/carmo-category-product/edit.js:338
+msgid "H1"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:342
+msgid "H2"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:346
+msgid "H3"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:350
+msgid "Span (sem heading)"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:363
+msgid "Título em maiúsculas"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:375
+msgid "Produtos a mostrar"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:389
+msgid "Colunas (desktop)"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:402
+msgid "Colunas (mobile)"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:415
+msgid "Alinhamento dos cards"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:419
+msgid "Onde ficam os cards quando não chegam para encher a linha."
+msgstr ""
+
+#: src/carmo-category-product/edit.js:426
+msgid "Esquerda"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:430
+msgid "Centro"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:434
+msgid "Direita"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:444
+msgid "Limite de caracteres da descrição"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:448
+msgid "Define 0 para não mostrar descrição."
+msgstr ""
+
+#: src/carmo-category-product/edit.js:462
+msgid "Mostrar link \"Ver carrinho\" após adicionar"
+msgstr ""
+
+#: src/carmo-category-product/edit.js:476
+msgid "Este carousel está dentro de um bloco Product Collection e por isso não aparece no site: o WooCommerce esconde a coleção inteira. Move-o para fora, por exemplo para um Grupo."
+msgstr ""
+
+#: src/carmo-category-product/block.json
+msgctxt "block title"
+msgid "Carmo Category Product"
+msgstr ""
+
+#: src/carmo-category-product/block.json
+msgctxt "block description"
+msgid "Carousel de produtos WooCommerce por categoria ou com produtos escolhidos à mão, com número de colunas configurável para desktop e mobile."
+msgstr ""
+
+#: src/carmo-product-excerpt/block.json
+msgctxt "block title"
+msgid "Carmo Product Excerpt"
+msgstr ""
+
+#: src/carmo-product-excerpt/block.json
+msgctxt "block description"
+msgid "Descrição do produto truncada por caracteres, sem cortar palavras a meio. Uso interno do bloco Carmo Category Product dentro do Product Collection."
+msgstr ""

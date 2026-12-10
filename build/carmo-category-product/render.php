@@ -16,6 +16,8 @@
  * @see https://github.com/WordPress/gutenberg/blob/trunk/docs/reference-guides/block-api/block-metadata.md#render
  */
 
+defined( 'ABSPATH' ) || exit;
+
 if ( ! class_exists( 'WooCommerce' ) ) {
 	if ( current_user_can( 'activate_plugins' ) ) {
 		echo '<p>' . esc_html__( 'O WooCommerce tem de estar ativo para mostrar este carousel de produtos.', 'carmo-category-product' ) . '</p>';
@@ -156,7 +158,6 @@ $product_collection_attrs = array(
 		'order'                         => $product_ids ? 'asc' : 'desc',
 		'orderBy'                       => $product_ids ? 'post__in' : 'date',
 		'search'                        => '',
-		'exclude'                       => array(),
 		'inherit'                       => false,
 		'taxQuery'                      => $tax_query,
 		'isProductCollectionBlock'      => true,

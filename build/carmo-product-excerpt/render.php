@@ -9,6 +9,8 @@
  *     $block (WP_Block): The block instance.
  */
 
+defined( 'ABSPATH' ) || exit;
+
 if ( empty( $block->context['postId'] ) ) {
 	return;
 }
